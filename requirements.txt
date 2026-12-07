@@ -1,0 +1,3 @@
+duckdb>=1.0
+# Without duckdb, the demo transparently runs the same SQL on Python's
+# built-in sqlite3 — every model in sql/ is written to be portable.

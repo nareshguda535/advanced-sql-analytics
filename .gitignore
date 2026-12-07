@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Generated warehouse files (the demo builds in memory by default)
+*.duckdb
+*.db
+outputs/
+
+*.log
+.DS_Store
